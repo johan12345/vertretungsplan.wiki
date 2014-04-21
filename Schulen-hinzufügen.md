@@ -1,6 +1,6 @@
 Wenn du eine Schule hinzufügen möchtest, gibt es zwei mögliche Szenarien:
-* Deine Schule nutzt eine [unterstützte Vertretungsplan-Software](#Unterstützte Vertretungspläne)
-* Die Vertretungsplan-Software oder das Layout deiner Schule wird [noch nicht unterstützt](#Neue Systeme hinzufügen)
+* Deine Schule nutzt eine [unterstützte Vertretungsplan-Software](#unterst%C3%BCtzte-vertretungspl%C3%A4ne)
+* Die Vertretungsplan-Software oder das Layout deiner Schule wird [noch nicht unterstützt](#neue-systeme-hinzuf%C3%BCgen)
 
 ## Unterstützte Vertretungspläne
 Wenn dein Vertretungsplan schon unterstützt wird, ist es wahrscheinlich sehr leicht, ihn in die App einzubinden. Normalerweise musst du nur eine JSON-Datei mit Informationen über die Schule erstellen. Wie diese Datei aussehen muss, unterscheidet sich je nach System und ist unten aufgelistet.
