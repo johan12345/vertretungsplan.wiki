@@ -31,8 +31,6 @@ Die App unterstützt im Moment folgende Vertretungsplan-Softwares und -Layouts:
     "encoding": "ISO-8859-1",      <- Kodierung der Seite
     "baseurl":                     <- Basis-URL (Start-Adresse des Vertretungsplans, ohne "default.htm")
         "http://www.akg-bensheim.de/akgweb2011/content/Vertretung"
-    "stand_links": true,           <- Bei einigen Vertretungsplänen ist der Stand nicht rechts (unter dem Schulnamen), sondern
-                                       direkt über dem Vertretungsplan angegeben (optional, Standardwert: false)
     "columns": [                   <- Spaltenreihenfolge in der Tabelle
         "class", "ignore", "lesson", "type", "previousSubject", "subject", "previousRoom", "room", "desc" ],
     "class_in_extra_line": true,   <- Ob die Klasse in einer extra Zeile steht oder bei jeder Vertretung mit in der Zeile (optional, Standardwert: false)
