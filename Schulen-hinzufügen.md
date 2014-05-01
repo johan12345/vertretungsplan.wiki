@@ -15,6 +15,9 @@ Die App unterstützt im Moment folgende Vertretungsplan-Softwares und -Layouts:
 {
     "name": "Lornsenschule",    <- Name der Schule
     "city": "Schleswig",        <- Stadt
+    "geo": [                    <- geografische Position der Stadt (wird im Moment nicht genutzt)
+        54.5188033,9.5632351
+    ]
     "api": "untis-monitor",     <- Art des Stundenplans
     "data": {
                                 <- Der Inhalt hier unterscheidet sich je nach Vertretungsplan (siehe unten)
