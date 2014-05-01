@@ -8,7 +8,7 @@ Wenn dein Vertretungsplan schon unterstützt wird, ist es wahrscheinlich sehr le
 Die App unterstützt im Moment folgende Vertretungsplan-Softwares und -Layouts:
 * [GP Untis](http://www.grupet.at/de/produkte/untis/uebersicht_untis.php) Info-Stundenplan (nicht WebUntis!)
     * Info-Stundenplan (Beispiel: [AKG Bensheim](http://www.akg-bensheim.de/akgweb2011/content/Vertretung/default.htm))
-    * Monitor-Stundenplan (Beispiel: [Lornsenschule Schleswig](http://vertretung.lornsenschule.de/schueler/subst_001.htm)) -> [Assistent](com-johan-vertretungsplan.appspot.com/webapp/step1.jsp)
+    * Monitor-Stundenplan (Beispiel: [Lornsenschule Schleswig](http://vertretung.lornsenschule.de/schueler/subst_001.htm)) -> [Assistent](http://com-johan-vertretungsplan.appspot.com/webapp/step1.jsp)
 
 ### Allgemeine Inhalte in der JSON-Datei
 ```
